@@ -1,0 +1,294 @@
+/* Login_1 */
+.Login_1 {
+  position: relative;
+  width: 1728px;
+  height: 1129px;
+  background: linear-gradient(68.83deg, #DCE5F2 4.49%, #F1F4F9 98.4%);
+}
+
+/* Vector 6 */
+.Vector_6 {
+  position: absolute;
+  width: 1319.28px;
+  height: 592.5px;
+  left: 315.35px;
+  top: 0.15px;
+  background: #F0F7FF;
+  transform: rotate(52.34deg);
+}
+
+/* Vector 7 */
+.Vector_7 {
+  position: absolute;
+  width: 1551.68px;
+  height: 592.51px;
+  left: 87.67px;
+  top: 170px;
+  background: #F3F8FF;
+  transform: rotate(-6.62deg);
+}
+
+/* Group 2507 */
+.Group_2507 {
+  position: absolute;
+  width: 862px;
+  height: 690px;
+  left: calc(50% - 862px/2);
+  top: calc(50% - 690px/2 + 6.5px);
+}
+
+/* Rectangle 2 */
+.Rectangle_2 {
+  position: absolute;
+  width: 862px;
+  height: 690px;
+  left: 433px;
+  top: 226px;
+  background: linear-gradient(0deg, #E6EEF8, #E6EEF8), #CFD8DC;
+  box-shadow: -16px -16px 40px rgba(253, 255, 255, 0.8), 16px 16px 40px rgba(187, 195, 206, 0.6);
+  border-radius: 8px;
+  transform: rotate(180deg);
+}
+
+/* Group 2629 */
+.Group_2629 {
+  position: absolute;
+  width: 677.2px;
+  height: 526px;
+  left: 520px;
+  top: 308px;
+}
+
+/* Group 2502 */
+.Group_2502 {
+  position: absolute;
+  width: 172.92px;
+  height: 36px;
+  left: 778px;
+  top: 308px;
+}
+
+/* Group 2 */
+.Group_2 {
+  position: absolute;
+  width: 16.92px;
+  height: 28.92px;
+  left: 778px;
+  top: 308.72px;
+}
+
+/* Vector 1 */
+.Vector_1 {
+  position: absolute;
+  width: 8.46px;
+  height: 14.37px;
+  left: 778px;
+  top: 323.27px;
+  border: 7.81129px solid #4B93E7;
+}
+
+/* Vector 2 */
+.Vector_2 {
+  position: absolute;
+  width: 8.46px;
+  height: 14.37px;
+  left: 786.46px;
+  top: 323.27px;
+  border: 7.81129px solid #4B93E7;
+  transform: matrix(-1, 0, 0, 1, 0, 0);
+}
+
+/* Group 1 */
+.Group_1 {
+  position: absolute;
+  width: 16.92px;
+  height: 14.37px;
+  left: 778px;
+  top: 323.27px;
+}
+
+/* Vector 3 */
+.Vector_3 {
+  position: absolute;
+  width: 8.46px;
+  height: 14.37px;
+  left: 778px;
+  top: 323.27px;
+  background: #082777;
+}
+
+/* Vector 4 */
+.Vector_4 {
+  position: absolute;
+  width: 8.46px;
+  height: 14.37px;
+  left: 786.46px;
+  top: 323.27px;
+  background: #F7AC25;
+  transform: matrix(-1, 0, 0, 1, 0, 0);
+}
+
+/* Ellipse 1 */
+.Ellipse_1 {
+  position: absolute;
+  width: 11.9px;
+  height: 10.42px;
+  left: 780.6px;
+  top: 308.72px;
+  background: #4B93E7;
+}
+
+/* BlueBird HR */
+.BlueBird_HR {
+  position: absolute;
+  width: 140px;
+  height: 36px;
+  left: 810.92px;
+  top: 308px;
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 36px;
+  text-transform: capitalize;
+  color: #082777;
+}
+
+/* Group 2628 */
+.Group_2628 {
+  position: absolute;
+  width: 677.2px;
+  height: 418px;
+  left: 520px;
+  top: 416px;
+}
+
+/* Group 2495 */
+.Group_2495 {
+  position: absolute;
+  width: 256px;
+  height: 227.18px;
+  left: 520px;
+  top: calc(50% - 227.18px/2 + 56.09px);
+}
+
+/* undraw_resume_folder_re_e0bi 1 */
+.undraw_resume_folder_re_e0bi_1 {
+  position: absolute;
+  width: 256px;
+  height: 206.41px;
+  left: 520px;
+  top: 527.77px;
+}
+
+/* Rectangle 3 (Ops ID / Gmail box) */
+.Rectangle_3 {
+  box-sizing: border-box;
+  position: absolute;
+  width: 333px;
+  height: 48px;
+  left: 864.2px;
+  top: 516px;
+  background: #DDEAFB;
+  border: 1px solid #4B93E7;
+  border-radius: 8px;
+}
+
+/* Rectangle 12 (Password box) */
+.Rectangle_12 {
+  box-sizing: border-box;
+  position: absolute;
+  width: 333px;
+  height: 48px;
+  left: 864.2px;
+  top: 596px;
+  background: #DDEAFB;
+  border: 1px solid #4B93E7;
+  border-radius: 8px;
+}
+
+/* Group 2497 (Login button) */
+.Group_2497 {
+  position: absolute;
+  width: 333px;
+  height: 48px;
+  left: 864px;
+  top: 716px;
+}
+.Group_2497 .btn-primary {
+  width: 100%;
+  height: 100%;
+  background: #F7AC25;
+  border-radius: 8px;
+  font-family: 'Poppins';
+  font-weight: 600;
+  color: #F3F8FF;
+  font-size: 16px;
+}
+
+/* Group 2498 (Google button) */
+.Group_2498 {
+  position: absolute;
+  width: 333px;
+  height: 48px;
+  left: 864px;
+  top: 780px;
+}
+.Group_2498 .btn-google {
+  width: 100%;
+  height: 100%;
+  background: #4B93E7;
+  border-radius: 8px;
+  font-family: 'Poppins';
+  font-weight: 600;
+  color: #E6EEF8;
+  font-size: 16px;
+}
+
+/* Login title */
+.Login {
+  position: absolute;
+  width: 109px;
+  height: 60px;
+  left: 872px;
+  top: 416px;
+  font-family: 'Poppins';
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 60px;
+  color: #4B93E7;
+}
+
+/* Sign Up */
+.Sign_Up {
+  position: absolute;
+  width: 91px;
+  height: 36px;
+  left: 1022px;
+  top: 431px;
+  font-family: 'Poppins';
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 36px;
+  color: #4B93E7;
+  opacity: 0.5;
+}
+
+/* Footer */
+.footer {
+  position: absolute;
+  width: 100%;
+  bottom: 50px;
+  text-align: center;
+  font-family: 'Poppins';
+}
+.Release_Notes {
+  font-weight: 600;
+  text-decoration: underline;
+  color: #4B93E7;
+}
+.version,
+.copyright {
+  font-weight: 400;
+  color: #4B93E7;
+}
